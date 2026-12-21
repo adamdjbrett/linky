@@ -4,14 +4,15 @@
   "description": "Link list adam dj brett",
   "type": "module",
   "scripts": {
-    "build": "npx @11ty/eleventy",
-    "build-nocolor": "cross-env NODE_DISABLE_COLORS=1 npx @11ty/eleventy",
-    "build-ghpages": "npx @11ty/eleventy --pathprefix=/adamdjbrett/",
-    "start": "npx @11ty/eleventy --serve --quiet",
-    "start-ghpages": "npx @11ty/eleventy --pathprefix=/adamdjbrett/ --serve --quiet",
-    "debug": "cross-env DEBUG=Eleventy* npx @11ty/eleventy",
-    "debugstart": "cross-env DEBUG=Eleventy* npx @11ty/eleventy --serve --quiet",
-    "benchmark": "cross-env DEBUG=Eleventy:Benchmark* npx @11ty/eleventy"
+    "build": "eleventy",
+    "build-nocolor": "cross-env NODE_DISABLE_COLORS=1 eleventy",
+    "build-ghpages": "eleventy --pathprefix=/adamdjbrett/",
+    "start": "npm run dev",
+    "start-ghpages": "eleventy --pathprefix=/adamdjbrett/ --serve --quiet",
+    "debug": "cross-env DEBUG=Eleventy* eleventy",
+    "debugstart": "cross-env DEBUG=Eleventy* eleventy --serve --quiet",
+    "benchmark": "cross-env DEBUG=Eleventy:Benchmark* eleventy",
+    "dev": "eleventy --quiet --serve --port=8080"
   },
   "repository": {
     "type": "git",
